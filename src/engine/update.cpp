@@ -1,6 +1,6 @@
 #include "veng/engine.hpp"
 
-#include "veng/common/color_presets.h"
+#include "veng/common/color_presets.hpp"
 #include "veng/window/sdl.hpp"
 #include "veng/render/rsdl.hpp"
 

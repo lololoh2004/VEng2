@@ -3,7 +3,7 @@
 #include <SDL3/SDL_init.h>
 
 #include "veng/term.hpp"
-#include "veng/common/color_presets.h"
+#include "veng/common/color_presets.hpp"
 
 
 SDLWindow::SDLWindow()  = default;

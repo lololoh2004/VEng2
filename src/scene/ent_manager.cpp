@@ -1,4 +1,4 @@
-#include "veng/scene/ent_manager.hpp"
+#include "veng/entity_sys/ent_manager.hpp"
 
 
 entityManager::entityManager(){

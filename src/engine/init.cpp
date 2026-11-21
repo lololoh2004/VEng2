@@ -5,12 +5,12 @@
 #include "veng/file_sys.h"
 #include "veng/window/sdl.hpp"
 #include "veng/render/rsdl.hpp"
-#include "veng/scene/ent_manager.hpp"
+#include "veng/entity_sys/ent_manager.hpp"
 #include "veng/script/lua_jit.hpp"
 #include "veng/term.hpp"
 
 // Small QoL
-#include "veng/common/color_presets.h"
+#include "veng/common/color_presets.hpp"
 
 // MSWLua
 #include <mswlua/c_api/run_str_script.hpp>

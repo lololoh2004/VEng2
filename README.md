@@ -1,60 +1,111 @@
-<img src="resources/.build_res/veng256_new.png" alt="OldEngineIcon" width="150">
+<img src="resources/.build_res/veng_banner.png" alt="OldEngineIcon" width="400">
 
+###### ( Actually, it's my third try, but the first version had a different name )
 
-[![badge](https://shieldcn.dev/badge/language-C++.svg?variant=outline&size=xs&logo=cplusplus&split=true)](https://github.com/topics/cpp)
-[![badge](https://shieldcn.dev/badge/language-C.svg?variant=outline&size=xs&logo=c&split=true)](https://github.com/topics/c)
-[![badge](https://shieldcn.dev/badge/language-LUA.svg?variant=outline&size=xs&logo=lua&split=true)](https://github.com/topics/lua)
-
-[![badge](https://shieldcn.dev/badge/build--gen-CMAKE.svg?variant=outline&size=xs&logo=cmake&split=true)](https://github.com/topics/cmake)
-[![badge](https://shieldcn.dev/badge/downoload%20deps.%20via-BAT%20/%20SH.svg?variant=outline&size=xs&logo=ri%3ABsTerminalFill&split=true)](https://www.youtube.com/watch?v=gnzYZ_6RmgA)
-
-[![badge](https://shieldcn.dev/github/vercel/next.js/license.svg?variant=outline&size=xs&split=true)](https://github.com/lololoh2004/VEng2/blob/main/LICENSE)
-[![badge](https://shieldcn.dev/github/vercel/next.js/last-commit.svg?variant=outline&size=xs&split=true)](https://github.com/lololoh2004/VEng2/commits)
-
-
-# VEng2
-###### ( Actually, it is Veng3, but the first version had a different name )
-### What is this ??
-This is my third attempt at creating my own engine **for my future game**
+[![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
+![C++23](https://img.shields.io/badge/IDE-CLion-black?logo=clion)
+[![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
+[![MIT License](https://img.shields.io/badge/MIT%20License-FFFFFF)](#)
 
 
 ### What is the project idea ??
-The core idea behind this engine is complete customization via modules and extensive modding of games built on it
-###### ( but to cut the bullshit, I’m just fucking around )
-It is worth noting that **I am no programming genius** ; this project is best viewed simply as a work in which I present **my vision** of an ideal engine
+I want to create a launcher for Minecraft
 
 
-### Which of my own modules I use ??
+### Description of engine modules
 
-- [![badge](https://shieldcn.dev/badge/scripts-MSWLua.svg?variant=outline&size=xs&split=true)](https://github.com/lololoh2004/MSWLua) <img src="https://avatars.githubusercontent.com/u/171546774?s=60&v=4" width="25" style="vertical-align: up;">
-
-    Used for **scripting** via [LuaJIT](https://github.com/luajit/luajit) <img src="https://avatars.githubusercontent.com/u/11773774?s=60&v=4" width="15" style="vertical-align: middle;"> and its FFI
-
-- [![badge](https://shieldcn.dev/badge/utils-LoUtils.svg?variant=outline&size=xs&split=true)](https://github.com/lololoh2004/LolohUtilsPack) <img src="https://avatars.githubusercontent.com/u/171546774?s=60&v=4" width="25" style="vertical-align: up;">
-
-    A **utility pack.** containing common code used in my projects
-
-
-### Which third-party modules am I using? ??
-
-- [![badge](https://shieldcn.dev/badge/render-RayLib.svg?variant=outline&size=xs&split=true)](https://github.com/raysan5/raylib) <img src="https://github.com/raysan5/raylib/raw/master/logo/raylib_logo_animation.gif" width="25" style="vertical-align: up;">
-
-  It will be used for **rendering** until the [rSDL](https://github.com/lololoh2004/raysdl2) <img src="https://avatars.githubusercontent.com/u/171546774?s=60&v=4" width="15" style="vertical-align: middle;"> is written ( which will take a long time )
-
-- [![badge](https://shieldcn.dev/badge/debug%20menu-ImGUI.svg?variant=outline&size=xs&split=true)](https://github.com/ocornut/imgui) <img src="https://avatars.githubusercontent.com/u/8225057?s=60&v=4" width="25" style="vertical-align: up;"> ( and the corresponding **binding** )
-
-- [![badge](https://shieldcn.dev/badge/file%20system-PhysFS.svg?variant=outline&size=xs&split=true)](https://github.com/icculus/physfs) <img src="https://avatars.githubusercontent.com/u/673562?s=60&v=4" width="25" style="vertical-align: up;">
-
-- And **oooothes..** ( if I add a library and forget to specify it )
-
-
-<table width="100%">
-  <tr bgcolor="#2b2214">
-    <td style="padding: 15px; border-left: 5px solid #d29922; color: #e6edf3;">
-      ⚠️ <strong>WARNING:<br></strong> This project is NOT UNDER ACTIVE DEVELOPMENT due to the creationof separate modules such as rSDL, MSWLua, LoUtils, and others
-    </td>
-  </tr>
+<table>
+  <thead>
+    <tr>
+      <th>Module</th>
+      <th>Libs. used</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="2">File system</td>
+      <td><b><a href="https://icculus.org">PhysFS</a></b></td>
+      <td>Used to gain access to resources and to easily modify them</td>
+    </tr>
+    <tr>
+      <td><b><a href="https://www.libsdl.org/">SDL3 ( Filesystem )</a></b></td>
+      <td>Used in cases where access to the native file system is required</td>
+    </tr>
+    <tr>
+      <td>Script system</td>
+      <td><b><a href="https://luajit.org/">LuaJIT</a></b></td>
+      <td>Used for executing project code ( <code>bprint</code> )</td>
+    </tr>
+    <tr>
+      <td>Input system</td>
+      <td><b><a href="https://www.libsdl.org/">SDL3 ( Input )</a></b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Window system</td>
+      <td><b><a href="https://www.libsdl.org/">SDL3 ( Window )</a></b></td>
+      <td></td>
+    </tr>
+    <tr>
+      <td rowspan="4">Render system</td>
+      <td><b><a href="https://www.libsdl.org/">SDL3 ( Render )</a></b></td>
+      <td>Used as the primary backend for rendering</td>
+    </tr>
+    <tr>
+      <td><b><a href="https://github.com/libsdl-org/SDL_shadercross/">SDL3 Shadercross</a></b></td>
+      <td>Used when working with shaders</td>
+    </tr>
+    <tr>
+      <td><b><a href="https://github.com/ocornut/imgui/">ImGUI</a></b></td>
+      <td>Used as a lib for creating the main UI / debug UI</td>
+    </tr>
+    <tr>
+      <td><b><a href="https://github.com/cimgui/cimgui/">cImGUI</a></b></td>
+      <td>Used as a compatibility layer for LuaJIT</td>
+    </tr>
+  </tbody>
 </table>
+
+###### * The list may change when creating a new module or adding logic to an existing empty module
+
+
+### Description of the use of programming languages
+
+
+| Language                  | Description                                                                                                                                          |
+|:--------------------------|:-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| **CXX ( C++ )**           | The engine's primary language, in which almost the entire backend is written                                                                         |
+| **CMake**                 | CMakeLists.txt file and common code in ./cmake                                                                                                       |
+| **Lua**                   | Important scripts for the engine to function                                                                                                         |
+| **Batch / Shell scripts** | Small utility scripts. Example: a script for creating a user build (a release version stripped of debug files and etc.) ( in resources/.build_res/ ) |
+
+
+### "How can I build it ??"
+
+
+#### Option 1: Using a JetBrains Clion IDE
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/lololoh2004/VEng2
+   ```
+2. Open the "VEng2" folder in your IDE ( CMake is the default for CLion )
+3. Wait for CMake to configure the project and download dependencies, then press **Build** button
+
+
+#### Option 2: Using terminal
+> <b> Note : I don’t use CMake or Git manually, so I honestly have no fucking clue if the information I have entered here is correct </b>
+
+```bash
+git clone https://github.com/lololoh2004/VEng2
+cd VEng2
+cmake -B build
+cmake --build build --config Release
+```
+
+
+
 
 <details>
   <summary>Honorable mention</summary>
