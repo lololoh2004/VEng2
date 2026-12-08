@@ -160,8 +160,8 @@ add_executable(VEng2
         src/file_sys/physfs/init.cpp
         src/file_sys/sdl/get_cur_path.cpp
 
-        include/veng/scene/ent_manager.hpp
-        src/scene/ent_manager.cpp
+#        include/veng/scene/ent_manager.hpp
+#        src/scene/ent_manager.cpp
 
         # Window section ( SDL3 backnd )
         include/veng/window/sdl.hpp
@@ -187,6 +187,9 @@ add_executable(VEng2
         src/script/lua_jit/state_base.cpp
         src/script/lua_jit/api_init.cpp
         src/file_sys/physfs/read_smth.cpp
+        src/render/rsdl/load/shader.cpp
+        src/script/lua_jit/call_hooks.cpp
+        src/file_sys/physfs/mount.cpp
 
         # UNSORTED section
 

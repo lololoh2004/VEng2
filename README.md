@@ -3,7 +3,6 @@
 ###### ( Actually, it's my third try, but the first version had a different name )
 
 [![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
-![C++23](https://img.shields.io/badge/IDE-CLion-black?logo=clion)
 [![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff)](#)
 [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](#)
 [![MIT License](https://img.shields.io/badge/MIT%20License-FFFFFF)](#)

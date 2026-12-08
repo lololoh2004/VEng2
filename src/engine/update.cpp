@@ -3,6 +3,8 @@
 #include "veng/common/color_presets.hpp"
 #include "veng/window/sdl.hpp"
 #include "veng/render/rsdl.hpp"
+#include "veng/term.hpp"
+#include "veng/script/lua_jit.hpp"
 
 
 void vEngine::updateEvent(const SDL_Event* event){
@@ -11,7 +13,12 @@ void vEngine::updateEvent(const SDL_Event* event){
     }
 }
 
+void vEngine::updateLogic(){
+    m_scriptSys->callHooks();
+}
+
 void vEngine::updateFrame(){
+    updateLogic();
     if (!m_window->windowShouldClose()){
         m_render->setBgColor(CLR_DARKGRAY);
 

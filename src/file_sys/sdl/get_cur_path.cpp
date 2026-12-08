@@ -4,7 +4,7 @@
 #include <string>
 
 
-std::string fileSys::nGetExePath(){
+std::string nativeFileSys::getExePath(){
     const char* path = SDL_GetBasePath();
     if (path == nullptr) return "";
     return path;

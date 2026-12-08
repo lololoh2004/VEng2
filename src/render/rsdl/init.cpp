@@ -10,7 +10,7 @@
 
 bool rSDLRender::initRender(){
     // SDL_GPUShaderFormat formats = SDL_GPU_SHADERFORMAT_SPIRV | SDL_GPU_SHADERFORMAT_MSL | SDL_GPU_SHADERFORMAT_DXIL;
-    SDL_GPUShaderFormat formats = SDL_GPU_SHADERFORMAT_SPIRV;
+    SDL_GPUShaderFormat formats = SDL_GPU_SHADERFORMAT_SPIRV | SDL_GPU_SHADERFORMAT_DXBC | SDL_GPU_SHADERFORMAT_MSL;
     m_gpuDevice = SDL_CreateGPUDevice(formats, true, nullptr);
     if (!m_gpuDevice){
         log(std::string("GPU device creation failed : ").append(SDL_GetError()), "SDL_GPU", CLR_RED);

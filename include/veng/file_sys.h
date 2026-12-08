@@ -5,10 +5,10 @@
 
 
 struct virtualFileSys{
-    bool init(const char *argv0);
-    void mount(std::string_view path);
+    bool init(const char* argv0);
+    void mount(std::string_view nPath, std::string_view vPath, int appendToPath);
     void unmount(std::string_view path);
-    void readStr(std::string_view path);
+    std::string readStr(std::string_view vPath);
 };
 
 struct nativeFileSys{
@@ -20,12 +20,10 @@ public:
     fileSys() = default;
     ~fileSys();
 
-    bool vInit(const char *argv0);
-    // bool sdlInit();
-    std::string nGetExePath();
-    void vMountBase(std::string_view bPrintPath);
-    std::string vReadStr(std::string_view vPath);
-private:
     virtualFileSys vfs;
     nativeFileSys  nfs;
+
+    bool init(const char* argv0) { return vfs.init(argv0); }
+    void mountBase(std::string_view bPrintPath);
+private:
 };

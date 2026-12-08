@@ -1,5 +1,7 @@
 #pragma once
 
+#include "mswlua/c_api/func_call.hpp"
+
 
 class  strScript;
 struct lua_State;
@@ -35,4 +37,10 @@ struct luaScriptSys{
     luaStateWrapp cl;
 
     void initAPI();
+    void initFuncsSV();
+    void initHooksSV();
+
+    void callHooks();
+private:
+    funcCall m_hookCallSV;
 };

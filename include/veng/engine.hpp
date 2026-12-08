@@ -29,7 +29,7 @@ class vEngine{
     std::unique_ptr<luaScriptSys>  m_scriptSys;
     std::unique_ptr<SDLWindow>     m_window;
     std::unique_ptr<rSDLRender>    m_render;
-    std::unique_ptr<entityManager> m_entManager;
+    // std::unique_ptr<entityManager> m_entManager;
 
     std::vector<argContainer> m_engineArgs;
     std::vector<argContainer> m_autorunArgs;
@@ -49,6 +49,7 @@ public:
     [[nodiscard]] std::string_view getArg(argType type, std::string_view name) const;
 
     void updateFrame();
+    void updateLogic();
     void updateEvent(const SDL_Event* event);
     void shutdownAll();
 

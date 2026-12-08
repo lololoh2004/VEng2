@@ -26,14 +26,21 @@ void vEngine::initModules(){
     // VFSys
     log("Enter vfsys init..", "ENG", CLR_GRAY);
     m_fileSys =  std::make_unique<fileSys>();
-    m_fileSys -> vInit(getArg(ENGINE_ARG, "exe_path").data());
-    m_fileSys -> vMountBase(getArg(ENGINE_ARG, "bp_print"));
+    m_fileSys -> vfs.init(getArg(ENGINE_ARG, "exe_path").data());
+    m_fileSys -> mountBase(getArg(ENGINE_ARG, "bp_print"));
 
     // Lua init
     log("Enter script backend init..", "ENG", CLR_GRAY);
     m_scriptSys = std::make_unique<luaScriptSys>();
     m_scriptSys -> initAPI();
-    strScript(m_scriptSys->sv, "print('[LUA] : Lua SV state init. successfully ( raw print() )')").runScript();
+    strScript(m_scriptSys->sv,
+        "package.path = package.path .. ';./resources/lua_scripts/?.lua'\n"
+        "local hookSys = require('hook_sys')\n"
+        "-- hookSys.add('think', 'engine_dflt_007', function() print('1') end)\n"
+    ).runScript();
+    m_scriptSys->initHooksSV();
+    // log(hookSysLuaFile, "ENG", CLR_GRAY);
+    strScript(m_scriptSys->sv, "print('[LUA] Lua SV state init. successfully ( raw print() )')").runScript();
 
     // Window init
     log("Enter window init..", "ENG", CLR_GRAY);
@@ -48,7 +55,7 @@ void vEngine::initModules(){
     m_render -> initIGUI();
 
     // Scene sys. init
-    m_entManager = std::make_unique<entityManager>();
+    // m_entManager = std::make_unique<entityManager>();
 }
 
 

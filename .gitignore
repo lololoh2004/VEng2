@@ -1,6 +1,7 @@
 cmake-build-*/
 CMakeCache.txt
 resources/.user_build/
+imgui.ini
 
 lib/
 

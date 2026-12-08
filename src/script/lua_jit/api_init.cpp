@@ -8,7 +8,7 @@
 #include <format>
 
 
-void luaScriptSys::initAPI(){
+void luaScriptSys::initFuncsSV(){
     std::string result;
 
     // ONLY for server side for now
@@ -38,4 +38,12 @@ void luaScriptSys::initAPI(){
     // m_states[SV_State].doStr(apiBridge);
     openLibs(sv);
     strScript(sv, svApiBridge).runScript();
+}
+void luaScriptSys::initHooksSV(){
+    // LUA PACKAGE KOSTIL
+    m_hookCallSV.init(sv, "package.loaded.hook_sys.call");
+}
+
+void luaScriptSys::initAPI(){
+    initFuncsSV();
 }
