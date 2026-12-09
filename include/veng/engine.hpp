@@ -48,9 +48,9 @@ public:
     [[nodiscard]] bool hasArg(argType type, std::string_view name) const;
     [[nodiscard]] std::string_view getArg(argType type, std::string_view name) const;
 
-    void updateFrame();
-    void updateLogic();
-    void updateEvent(const SDL_Event* event);
+    void updateFrame() const;
+    void updateLogic() const;
+    void updateEvent(const SDL_Event* event) const;
     void shutdownAll();
 
     // void DEBUG_FUNC1();

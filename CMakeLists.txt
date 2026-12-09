@@ -156,7 +156,7 @@ add_executable(VEng2
         src/term/init.cpp
         src/term/print.cpp
 
-        include/veng/file_sys.h
+        include/veng/file_sys.hpp
         src/file_sys/physfs/init.cpp
         src/file_sys/sdl/get_cur_path.cpp
 
@@ -172,7 +172,6 @@ add_executable(VEng2
         # Render section ( RSDL backnd / SDL3 GPU backnd)
         src/render/rsdl/init.cpp
         src/render/rsdl/draw.cpp
-        src/render/rsdl/load_shader.cpp
 
         src/render/rsdl/ig/init.cpp
         src/render/rsdl/ig/draw.cpp

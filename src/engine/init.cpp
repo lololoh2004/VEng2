@@ -2,10 +2,9 @@
 #include "veng/engine.hpp"
 
 // Veng module headers
-#include "veng/file_sys.h"
+#include "veng/file_sys.hpp"
 #include "veng/window/sdl.hpp"
 #include "veng/render/rsdl.hpp"
-#include "veng/entity_sys/ent_manager.hpp"
 #include "veng/script/lua_jit.hpp"
 #include "veng/term.hpp"
 

@@ -17,6 +17,7 @@ bool SDLWindow::initWindow(){
     log("SDL root initialized", "SDL_WIN", CLR_GREEN);
 
     g_window = SDL_CreateWindow(m_title, m_width, m_height, SDL_WINDOW_RESIZABLE);
+    // g_window = SDL_CreateWindow(m_title, m_width, m_height, SDL_WINDOW_TRANSPARENT | SDL_WINDOW_BORDERLESS | SDL_WINDOW_RESIZABLE);
     if (!g_window){
         log(std::string("Window creation failed : ").append(SDL_GetError()), "SDL_WIN", CLR_RED);
         SDL_Quit();

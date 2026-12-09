@@ -7,17 +7,17 @@
 #include "veng/script/lua_jit.hpp"
 
 
-void vEngine::updateEvent(const SDL_Event* event){
+void vEngine::updateEvent(const SDL_Event* event) const{
     if (m_render){
         m_render->updateIGUIEvents(event);
     }
 }
 
-void vEngine::updateLogic(){
+void vEngine::updateLogic() const{
     m_scriptSys->callHooks();
 }
 
-void vEngine::updateFrame(){
+void vEngine::updateFrame() const{
     updateLogic();
     if (!m_window->windowShouldClose()){
         m_render->setBgColor(CLR_DARKGRAY);

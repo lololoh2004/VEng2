@@ -1,4 +1,4 @@
-#include "veng/file_sys.h"
+#include "veng/file_sys.hpp"
 
 #include <physfs.h>
 #include <string>
@@ -16,6 +16,6 @@ void fileSys::mountBase(std::string_view bPrintPath){
     log("Mounting your bprint. Details : \n - Path : " + bPrintDir, "VFS", CLR_GRAY);
     vfs.mount(bPrintDir, "/bprint", 1);
     std::string baseDir = nfs.getExePath();
-    log("Mounting your bprint. Details : \n - Path : " + baseDir, "VFS", CLR_GRAY);
+    log("Mounting your root. Details : \n - Path : " + baseDir, "VFS", CLR_GRAY);
     vfs.mount(baseDir, "/", 1);
 }
